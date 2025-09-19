@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Me & Mine — Home</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-bar">
+      <a href="index.html" class="logo">Me & Mine</a>
+      <nav>
+        <a href="hoodies.html">Hoodies</a>
+        <a href="shirts.html">Shirts</a>
+        <a href="jeans.html">Jeans</a>
+        <a href="caps.html">Caps</a>
+        <a href="bracelets.html">Bracelets</a>
+      </nav>
+      <a href="cart.html" class="cart-link">🛒 <span id="cartCount">0</span></a>
+    </div>
+  </header>
+
+  <main class="hero">
+    <div class="hero-text">
+      <h1>Welcome to Me & Mine</h1>
+      <p>Streetwear for every vibe — explore hoodies, tees, jeans, caps & bracelets.</p>
+      <a href="shirts.html" class="btn">Shop Now</a>
+    </div>
+    <div class="hero-img">
+      <img src="images/me-mine-shirt.png" alt="Me & Mine T-Shirt">
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Me & Mine</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

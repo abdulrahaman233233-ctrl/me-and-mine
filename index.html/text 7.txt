@@ -1,0 +1,65 @@
+// Update footer year
+document.getElementById("year").textContent = new Date().getFullYear();
+
+// Load cart from localStorage
+let cart = JSON.parse(localStorage.getItem("cart")) || [];
+
+// Update cart count in header
+function updateCartCount() {
+  const count = cart.reduce((sum, item) => sum + item.quantity, 0);
+  document.getElementById("cartCount").textContent = count;
+}
+updateCartCount();
+
+// Add to cart buttons
+document.querySelectorAll(".add-to-cart").forEach(button => {
+  button.addEventListener("click", e => {
+    const product = e.target.closest(".product");
+    const id = product.dataset.id;
+    const name = product.dataset.name;
+    const price = parseFloat(product.dataset.price);
+    const img = product.dataset.img;
+
+    const existing = cart.find(item => item.id === id);
+    if (existing) {
+      existing.quantity++;
+    } else {
+      cart.push({ id, name, price, img, quantity: 1 });
+    }
+
+    localStorage.setItem("cart", JSON.stringify(cart));
+    updateCartCount();
+    alert(`${name} added to cart!`);
+  });
+});
+
+// Cart page
+if (document.getElementById("cartItems")) {
+  const cartItemsDiv = document.getElementById("cartItems");
+  const cartTotalP = document.getElementById("cartTotal");
+  const clearCartBtn = document.getElementById("clearCart");
+
+  function renderCart() {
+    cartItemsDiv.innerHTML = "";
+    let total = 0;
+    cart.forEach(item => {
+      total += item.price * item.quantity;
+      cartItemsDiv.innerHTML += `
+        <div class="cart-item">
+          <img src="${item.img}" alt="${item.name}" width="60">
+          <strong>${item.name}</strong> x${item.quantity} — $${(item.price * item.quantity).toFixed(2)}
+        </div>
+      `;
+    });
+    cartTotalP.textContent = `Total: $${total.toFixed(2)}`;
+  }
+
+  renderCart();
+
+  clearCartBtn.addEventListener("click", () => {
+    cart = [];
+    localStorage.setItem("cart", JSON.stringify(cart));
+    renderCart();
+    updateCartCount();
+  });
+}

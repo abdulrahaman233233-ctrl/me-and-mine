@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Your Cart — Me & Mine</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-bar">
+      <a href="index.html" class="logo">Me & Mine</a>
+      <nav>
+        <a href="hoodies.html">Hoodies</a>
+        <a href="shirts.html">Shirts</a>
+        <a href="jeans.html">Jeans</a>
+        <a href="caps.html">Caps</a>
+        <a href="bracelets.html">Bracelets</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="cart-page">
+    <h1>Your Cart</h1>
+    <div id="cartItems"></div>
+    <p id="cartTotal"></p>
+    <button id="clearCart">Clear Cart</button>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Me & Mine</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>

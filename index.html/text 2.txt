@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Hoodies — Me & Mine</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-bar">
+      <a href="index.html" class="logo">Me & Mine</a>
+      <nav>
+        <a href="hoodies.html" class="active">Hoodies</a>
+        <a href="shirts.html">Shirts</a>
+        <a href="jeans.html">Jeans</a>
+        <a href="caps.html">Caps</a>
+        <a href="bracelets.html">Bracelets</a>
+      </nav>
+      <a href="cart.html" class="cart-link">🛒 <span id="cartCount">0</span></a>
+    </div>
+  </header>
+
+  <main class="category">
+    <h1>Hoodies</h1>
+    <div class="grid products">
+      <article class="product" data-id="h1" data-name="Me & Mine Unity Hoodie" data-price="60" data-img="images/me-mine-hoodie.png">
+        <img src="images/me-mine-hoodie.png" alt="Me & Mine Unity Hoodie">
+        <h3>Me & Mine Unity Hoodie</h3>
+        <p>$60</p>
+        <button class="add-to-cart">Add to cart</button>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Me & Mine</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
