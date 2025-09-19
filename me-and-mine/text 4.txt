@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Jeans — Me & Mine</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container nav-bar">
+      <a href="index.html" class="logo">Me & Mine</a>
+      <nav>
+        <a href="hoodies.html">Hoodies</a>
+        <a href="shirts.html">Shirts</a>
+        <a href="jeans.html" class="active">Jeans</a>
+        <a href="caps.html">Caps</a>
+        <a href="bracelets.html">Bracelets</a>
+      </nav>
+      <a href="cart.html" class="cart-link">🛒 <span id="cartCount">0</span></a>
+    </div>
+  </header>
+
+  <main class="category">
+    <h1>Jeans</h1>
+    <div class="grid products">
+      <article class="product" data-id="j1" data-name="Me & Mine Classic Jeans" data-price="50" data-img="images/jeans.png">
+        <img src="images/jeans.png" alt="Me & Mine Classic Jeans">
+        <h3>Me & Mine Classic Jeans</h3>
+        <p>$50</p>
+        <button class="add-to-cart">Add to cart</button>
+      </article>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <p>© <span id="year"></span> Me & Mine</p>
+  </footer>
+  <script src="script.js"></script>
+</body>
+</html>
